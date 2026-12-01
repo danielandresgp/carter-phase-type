@@ -1,5 +1,3 @@
-# carter-phase-type
-Reproducible R code for "On the rarity of technological life under major evolutionary transitions"
 # On the Rarity of Technological Life Under Major Evolutionary Transitions
 
 Reproducible base-R code (`Compute_tables_and_figures.R`) for Daniel Andrés Díaz-Pachón,
